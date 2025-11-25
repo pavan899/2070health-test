@@ -34,7 +34,7 @@ export default async function Page() {
 
     const imageUrl = post?.data[0]?.attributes?.heroImage?.data?.attributes?.url;
 
-    // preload images
+    // preload images for caching (fast image loads)
     try {
         await fetch(imageUrl);
     } catch (e) {
