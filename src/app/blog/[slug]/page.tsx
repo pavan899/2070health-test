@@ -5,7 +5,9 @@ import { Metadata } from 'next';
 
 export async function generateMetadata() {
 
-    const postData = await fetch('http://localhost:3000/api/get-post/123', {
+    const baseUrl = process.env.NEXT_API_PUBLIC_URL || "http://localhost:3000";
+
+    const postData = await fetch(`${baseUrl}/api/get-post/123`, {
         headers: {
             'Content-Type': 'application/json',
         }
@@ -24,7 +26,9 @@ export async function generateMetadata() {
 
 export default async function Page() {
 
-    const postData = await fetch('http://localhost:3000/api/get-post/123', {
+    const baseUrl = process.env.NEXT_API_PUBLIC_URL || "http://localhost:3000";
+
+    const postData = await fetch(`${baseUrl}/api/get-post/123`, {
         headers: {
             'Content-Type': 'application/json',
         }
