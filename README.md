@@ -54,6 +54,11 @@ npm install
 ```bash
 npm run dev
 ```
+### Open URL and go to path
+
+```bash
+http://localhost:3000/blog/123
+```
 
 ## Folder Structure
 
