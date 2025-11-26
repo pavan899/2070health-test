@@ -1,6 +1,5 @@
 import { BlockDataType, PostType } from '@/types/global-types'
 import Image from 'next/image'
-import React from 'react'
 
 import DynamicComponent from "@/dynamic-components"
 
@@ -8,7 +7,7 @@ export function PostPageClient({ post }: { post: PostType }) {
 
     return (
         <div>
-            <div className="w-full p-4 border-b border-gray-100">
+            <div className="w-full p-4 bg-white border-b border-gray-100 sticky top-0">
                 Header
             </div>
 
@@ -24,6 +23,7 @@ export function PostPageClient({ post }: { post: PostType }) {
                         className="w-full h-auto rounded-lg"
                         alt="Hero-image"
                         priority
+                        fetchPriority='high'
                     />
                 </div>
 
